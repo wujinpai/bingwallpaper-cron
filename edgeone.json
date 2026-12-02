@@ -5,6 +5,13 @@
   "nodeVersion": "22.17.1",
   "schedules": [
     {
+      "cron": "8 0 * * *",
+      "method": "GET",
+      "name": "update-0008",
+      "path": "/api/cron-update",
+      "timezone": "Asia/Shanghai"
+    },
+    {
       "cron": "38 0 * * *",
       "method": "GET",
       "name": "update-0038",
