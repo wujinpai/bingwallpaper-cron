@@ -1,0 +1,53 @@
+{
+  "cloudFunctions": {
+    "maxDuration": 60
+  },
+  "nodeVersion": "22.17.1",
+  "schedules": [
+    {
+      "cron": "38,55 0 * * *",
+      "method": "GET",
+      "name": "update-0038-0055",
+      "path": "/api/cron-update",
+      "timezone": "Asia/Shanghai"
+    },
+    {
+      "cron": "17,35 1 * * *",
+      "method": "GET",
+      "name": "update-0117-0135",
+      "path": "/api/cron-update",
+      "timezone": "Asia/Shanghai"
+    },
+    {
+      "cron": "39 2 * * *",
+      "method": "GET",
+      "name": "update-0239",
+      "path": "/api/cron-update",
+      "timezone": "Asia/Shanghai"
+    },
+    {
+      "cron": "15,38 3 * * *",
+      "method": "GET",
+      "name": "update-0315-0338",
+      "path": "/api/cron-update",
+      "timezone": "Asia/Shanghai"
+    },
+    {
+      "cron": "28 4 * * *",
+      "method": "GET",
+      "name": "update-0428",
+      "path": "/api/cron-update",
+      "timezone": "Asia/Shanghai"
+    },
+    {
+      "cron": "39 18 * * *",
+      "method": "GET",
+      "name": "update-1839",
+      "path": "/api/cron-update",
+      "timezone": "Asia/Shanghai"
+    }
+  ],
+  "installCommand": "echo skip",
+  "buildCommand": "echo skip",
+  "outputDirectory": "."
+}
